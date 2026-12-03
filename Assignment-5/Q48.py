@@ -1,3 +1,4 @@
+# Q48: Write a program to demonstrate the use of os.path.exists() and os.path.getsize().
 # Assignment 5 - Q48: Check file existence and display its size
 
 import os
