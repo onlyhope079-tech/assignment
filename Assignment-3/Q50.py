@@ -1,11 +1,9 @@
-# Assignment 3 - Q50: Set union, intersection, difference and symmetric difference
-
 first = {1, 2, 3, 4, 5}
 second = {4, 5, 6, 7, 8}
 
-print("First set:", first)
-print("Second set:", second)
-print("Union:", first.union(second))
-print("Intersection:", first.intersection(second))
-print("Difference (first - second):", first.difference(second))
-print("Symmetric difference:", first.symmetric_difference(second))
+print("First set:", sorted(first))
+print("Second set:", sorted(second))
+print("Union:", sorted(first | second))
+print("Intersection:", sorted(first & second))
+print("Difference (first - second):", sorted(first - second))
+print("Symmetric difference:", sorted(first ^ second))
