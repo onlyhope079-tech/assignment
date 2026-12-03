@@ -1,3 +1,4 @@
+# Q12: Write a program to demonstrate AND, OR and NOT logical operators.
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
 
