@@ -1,3 +1,4 @@
+# Q9: Write a program to calculate the value of sine, cosine and tangent for a given angle.
 # Assignment 4 - Q9: Demonstrate sin(), cos() and tan()
 
 import math
