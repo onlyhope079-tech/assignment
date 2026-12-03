@@ -1,3 +1,4 @@
+# Q5: Write a program to check whether a given string is a palindrome.
 # Assignment 3 - Q5: Check whether a string is a palindrome
 
 text = input("Enter a string: ")
