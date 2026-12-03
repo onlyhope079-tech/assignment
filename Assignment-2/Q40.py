@@ -1,3 +1,4 @@
+# Q40: Write a program to print all prime numbers within a given range.
 def is_prime(number):
     if number < 2:
         return False
