@@ -1,3 +1,4 @@
+# Q14: Write a program to accept text from the user and store it in a file.
 # Assignment 5 - Q14: Take text from the user and write it to a file
 
 file_name = "user_text.txt"
