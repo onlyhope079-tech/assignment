@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q6: Difference between / and //
-
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
 
