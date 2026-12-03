@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q18: Membership operators
-
 languages = ["Python", "C", "Java", "C++"]
 
 print("Available languages:", languages)
