@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q15: Bitwise AND, OR and XOR
-
 a = int(input("Enter first integer: "))
 b = int(input("Enter second integer: "))
 
