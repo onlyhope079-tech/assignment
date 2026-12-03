@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q38: Sum of digits of a number
-
 number = abs(int(input("Enter an integer: ")))
 total = 0
 
