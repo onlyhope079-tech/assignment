@@ -1,3 +1,4 @@
+# Q35: Write a function that returns both the sum and product of two numbers.
 # Assignment 4 - Q35: Return sum and product from a function
 
 def sum_and_product(a, b):
