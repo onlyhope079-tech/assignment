@@ -1,3 +1,4 @@
+# Q26: Write a program to demonstrate opening a file in append and read mode (a+).
 # Assignment 5 - Q26: Demonstrate a+ mode
 
 file_name = "aplus_mode.txt"
