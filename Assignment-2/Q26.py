@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q26: Voting eligibility
-
 age = int(input("Enter your age: "))
 
 if age >= 18:
