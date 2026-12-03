@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q3: Remainder without modulus operator
-
 dividend = int(input("Enter dividend: "))
 divisor = int(input("Enter divisor: "))
 
