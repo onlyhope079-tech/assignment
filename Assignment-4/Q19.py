@@ -1,3 +1,4 @@
+# Q19: Write a function to check whether a string is a palindrome.
 # Assignment 4 - Q19: Check whether a string is a palindrome using a function
 
 def is_palindrome(text):
