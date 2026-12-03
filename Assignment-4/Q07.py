@@ -1,3 +1,4 @@
+# Q7: Write a program to calculate the factorial of a number using the math module.
 # Assignment 4 - Q7: Find factorial using math.factorial()
 
 import math
