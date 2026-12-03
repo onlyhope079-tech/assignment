@@ -1,3 +1,4 @@
+# Q50: Write a program to create a text file, write data into it, read its contents, close it and finally delete it.
 import os
 
 file_name = "complete_file_handling_sample.txt"
