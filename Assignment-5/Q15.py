@@ -1,3 +1,4 @@
+# Q15: Write a program to append additional text to an existing file.
 # Assignment 5 - Q15: Append text to an existing file
 
 file_name = "append_sample.txt"
