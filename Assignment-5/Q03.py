@@ -1,3 +1,4 @@
+# Q3: Write a program to read only the first 10 characters from a file.
 # Assignment 5 - Q3: Read the first 10 characters from a file
 
 file_name = "sample.txt"
