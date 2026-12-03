@@ -1,3 +1,4 @@
+# Q6: Write a program to count uppercase and lowercase characters in a string.
 # Assignment 3 - Q6: Count uppercase and lowercase letters
 
 text = input("Enter a string: ")
