@@ -1,3 +1,4 @@
+# Q11: Write a program to create a new text file and write a welcome message into it.
 # Assignment 5 - Q11: Create a file and write a welcome message
 
 file_name = "welcome.txt"
