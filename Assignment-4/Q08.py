@@ -1,3 +1,4 @@
+# Q8: Write a program to calculate the GCD and LCM of two numbers using mathematical functions.
 # Assignment 4 - Q8: Find GCD and LCM of two numbers
 
 import math
