@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q14: Divisibility by both 3 and 5
-
 number = int(input("Enter an integer: "))
 
 if number % 3 == 0 and number % 5 == 0:
