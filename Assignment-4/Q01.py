@@ -1,3 +1,4 @@
+# Q1: Write a program to demonstrate the use of abs(), round() and pow() functions.
 # Assignment 4 - Q1: Demonstrate abs(), round() and pow()
 
 number = float(input("Enter a number: "))
