@@ -1,3 +1,4 @@
+# Q6: Write a program to count the total number of characters in a text file.
 # Assignment 5 - Q6: Count the number of characters in a file
 
 file_name = "sample.txt"
