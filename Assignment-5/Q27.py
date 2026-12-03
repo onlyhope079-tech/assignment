@@ -1,3 +1,4 @@
+# Q27: Write a program to display the current file pointer position using tell().
 # Assignment 5 - Q27: Demonstrate tell() method
 
 file_name = "tell_demo.txt"
