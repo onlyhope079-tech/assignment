@@ -1,3 +1,4 @@
+# Q18: Write a program to write student details such as name, roll number and marks into a file.
 # Assignment 5 - Q18: Store student details in a file
 
 file_name = "student_details.txt"
