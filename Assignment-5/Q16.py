@@ -1,3 +1,4 @@
+# Q16: Write a program to demonstrate the difference between write mode and append mode.
 # Assignment 5 - Q16: Demonstrate the difference between write and append modes
 
 file_name = "mode_demo.txt"
