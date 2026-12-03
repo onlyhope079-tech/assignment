@@ -1,3 +1,4 @@
+# Q32: Write a program to count the number of uppercase and lowercase letters in a file.
 # Assignment 5 - Q32: Count uppercase and lowercase letters in a file
 
 file_name = "case_sample.txt"
