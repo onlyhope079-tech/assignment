@@ -1,3 +1,4 @@
+# Q23: Write a program to demonstrate single quotes, double quotes and triple quotes.
 # Assignment 3 - Q23: Single, double and triple quoted strings
 
 single_quote = 'This is a single-quoted string.'
