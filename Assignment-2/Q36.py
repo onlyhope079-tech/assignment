@@ -1,3 +1,4 @@
+# Q36: Write a program to reverse a given integer using a while loop.
 number = int(input("Enter an integer: "))
 sign = -1 if number < 0 else 1
 number = abs(number)
