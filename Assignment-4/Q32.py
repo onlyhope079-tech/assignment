@@ -1,3 +1,4 @@
+# Q32: Write a function to demonstrate variable-length arguments using *args.
 # Assignment 4 - Q32: Demonstrate variable-length arguments using *args
 
 def calculate_sum(*numbers):
