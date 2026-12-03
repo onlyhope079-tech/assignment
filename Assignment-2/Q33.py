@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q33: Sum of first N natural numbers
-
 n = int(input("Enter a positive integer: "))
 
 if n < 1:
