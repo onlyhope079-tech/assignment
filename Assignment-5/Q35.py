@@ -1,3 +1,4 @@
+# Q35: Write a program to search for a specific word in a file and display whether it exists.
 # Assignment 5 - Q35: Search for a word in a file
 
 file_name = "search_sample.txt"
