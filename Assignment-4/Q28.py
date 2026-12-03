@@ -1,3 +1,4 @@
+# Q28: Write a function to calculate simple interest using arguments and a return statement.
 # Assignment 4 - Q28: Calculate simple interest using arguments and return value
 
 def simple_interest(principal, rate, time):
