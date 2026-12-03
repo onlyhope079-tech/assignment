@@ -1,3 +1,4 @@
+# Q2: Write a program to demonstrate floor division and modulus operators.
 a = int(input("Enter first integer: "))
 b = int(input("Enter second integer: "))
 
