@@ -1,3 +1,4 @@
+# Q12: Write a program to find the first and last occurrence of a character using string methods.
 # Assignment 3 - Q12: Find first and last occurrence of a character
 
 text = input("Enter a string: ")
