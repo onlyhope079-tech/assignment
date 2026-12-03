@@ -1,3 +1,4 @@
+# Q8: Write a program to swap two numbers using arithmetic operators.
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
 
