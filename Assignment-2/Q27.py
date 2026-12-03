@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q27: Grade using if-elif-else
-
 marks = float(input("Enter marks (0 to 100): "))
 
 if marks < 0 or marks > 100:
