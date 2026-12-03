@@ -1,3 +1,4 @@
+# Q47: Write a program to check whether a specified path represents a file or directory.
 # Assignment 5 - Q47: Check whether a path is a file or directory
 
 import os
