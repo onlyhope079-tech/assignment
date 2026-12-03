@@ -1,3 +1,4 @@
+# Q39: Write a program to check whether a number is prime using a loop.
 number = int(input("Enter an integer: "))
 
 if number <= 1:
