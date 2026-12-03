@@ -1,3 +1,4 @@
+# Q36: Write a program to find the longest word in a text file.
 # Assignment 5 - Q36: Find the longest word in a file
 
 file_name = "longest_word_sample.txt"
