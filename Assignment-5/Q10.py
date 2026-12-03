@@ -1,3 +1,4 @@
+# Q10: Write a program to display the contents of a file in reverse order of lines.
 # Assignment 5 - Q10: Display lines of a file in reverse order
 
 file_name = "sample.txt"
