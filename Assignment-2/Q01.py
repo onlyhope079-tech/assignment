@@ -1,3 +1,4 @@
+# Q1: Write a program to perform addition, subtraction, multiplication and division on two numbers.
 def calculate(first, second):
     print("Addition:", first + second)
     print("Subtraction:", first - second)
