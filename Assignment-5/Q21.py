@@ -1,0 +1,13 @@
+# Assignment 5 - Q21: Open a file in read mode
+
+file_name = "read_mode.txt"
+
+try:
+    with open(file_name, "x") as file:
+        file.write("This file is opened in read mode.\n")
+except FileExistsError:
+    pass
+
+file = open(file_name, "r")
+print(file.read())
+file.close()
