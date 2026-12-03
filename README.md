@@ -5,8 +5,6 @@
 **Roll number:** [Add your roll number]  
 **University:** [Add your university name]
 
-This repository contains beginner-friendly Python solutions arranged in five folders, following the uploaded assignment PDF.
-
 ## Assignments
 - [Assignment 1](Assignment-1/README.md) — Python basics, variables, data types and input/output
 - [Assignment 2](Assignment-2/README.md) — Operators, conditionals, loops and patterns
