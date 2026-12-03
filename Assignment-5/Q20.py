@@ -1,0 +1,9 @@
+# Assignment 5 - Q20: Write the first 100 natural numbers into a file
+
+file_name = "natural_numbers.txt"
+
+with open(file_name, "w") as file:
+    for number in range(1, 101):
+        file.write(str(number) + "\n")
+
+print("First 100 natural numbers saved.")
