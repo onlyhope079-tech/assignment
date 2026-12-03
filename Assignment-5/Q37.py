@@ -1,3 +1,4 @@
+# Q37: Write a program to read a file and display only those lines that start with a particular character.
 # Assignment 5 - Q37: Display lines starting with a given character
 
 file_name = "line_start_sample.txt"
