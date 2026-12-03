@@ -1,3 +1,4 @@
+# Q23: Write a program to demonstrate opening a file in append mode (a).
 # Assignment 5 - Q23: Open a file in append mode
 
 file_name = "append_mode.txt"
