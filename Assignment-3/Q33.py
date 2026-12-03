@@ -1,3 +1,4 @@
+# Q33: Write a program to delete an element from a list using the remove() method.
 # Assignment 3 - Q33: Remove an element from a list
 
 numbers = [10, 20, 30, 40, 50]
