@@ -1,3 +1,4 @@
+# Q33: Write a program to calculate the sum of the first N natural numbers.
 n = int(input("Enter a positive integer: "))
 
 if n < 1:
