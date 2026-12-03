@@ -1,3 +1,4 @@
+# Q29: Write a function to demonstrate positional arguments.
 def display_details(name, age, city):
     print(f"Name: {name}")
     print(f"Age: {age}")
