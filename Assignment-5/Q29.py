@@ -1,3 +1,4 @@
+# Q29: Write a program to read a file from a specified file pointer position.
 # Assignment 5 - Q29: Read a file from a particular position
 
 file_name = "position_demo.txt"
