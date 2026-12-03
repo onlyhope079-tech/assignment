@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q34: Factorial using a loop
-
 number = int(input("Enter a non-negative integer: "))
 
 if number < 0:
