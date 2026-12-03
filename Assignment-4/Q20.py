@@ -1,3 +1,4 @@
+# Q20: Write a function to reverse a given string.
 def reverse_string(text):
     return text[::-1]
 
