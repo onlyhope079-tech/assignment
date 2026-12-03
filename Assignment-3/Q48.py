@@ -1,3 +1,4 @@
+# Q48: Write a program to demonstrate tuple concatenation, repetition and slicing.
 # Assignment 3 - Q48: Tuple concatenation, repetition and slicing
 
 first = (1, 2, 3)
