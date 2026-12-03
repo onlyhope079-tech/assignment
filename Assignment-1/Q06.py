@@ -1,5 +1,4 @@
 # Q6: Write a program to create variables of different data types and display their values.
-# Assignment 1 - Q6: Demonstrate basic data types
 
 integer_value = 10
 float_value = 10.5
