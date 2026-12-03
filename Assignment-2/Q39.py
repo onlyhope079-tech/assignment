@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q39: Check prime number using a loop
-
 number = int(input("Enter an integer: "))
 
 if number <= 1:
