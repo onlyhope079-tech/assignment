@@ -1,3 +1,4 @@
+# Q37: Write a program to count the number of digits in a given integer.
 number = abs(int(input("Enter an integer: ")))
 
 if number == 0:
