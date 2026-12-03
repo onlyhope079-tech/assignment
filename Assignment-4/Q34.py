@@ -1,3 +1,4 @@
+# Q34: Write a function that accepts a string and returns the number of uppercase and lowercase characters.
 # Assignment 4 - Q34: Count uppercase and lowercase letters using a function
 
 def count_case(text):
