@@ -1,3 +1,4 @@
+# Q18: Write a program to demonstrate membership operators in and not in. <PARSED TEXT FOR PAGE: 3 / 8>
 languages = ["Python", "C", "Java", "C++"]
 
 print("Available languages:", languages)
