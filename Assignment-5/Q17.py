@@ -1,3 +1,4 @@
+# Q17: Write a program to copy the contents of one text file into another file.
 # Assignment 5 - Q17: Copy the contents of one file into another
 
 source_file = "source.txt"
