@@ -1,3 +1,4 @@
+# Q18: Write a function to check whether a number is prime.
 # Assignment 4 - Q18: Check whether a number is prime using a function
 
 def is_prime(number):
