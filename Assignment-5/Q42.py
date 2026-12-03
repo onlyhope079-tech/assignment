@@ -1,3 +1,4 @@
+# Q42: Write a program to display the name and other available information of a file using appropriate file-related functions.
 # Assignment 5 - Q42: Display file name and information
 
 import os
