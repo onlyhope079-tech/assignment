@@ -1,3 +1,4 @@
+# Q13: Write a program to write multiple lines into a file using the writelines() function.
 # Assignment 5 - Q13: Write multiple lines using writelines()
 
 file_name = "lines.txt"
