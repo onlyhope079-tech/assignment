@@ -1,3 +1,4 @@
+# Q7: Write a program to count the number of digits, alphabets and special characters in a string.
 # Assignment 3 - Q7: Count digits, alphabets and special characters
 
 text = input("Enter a string: ")
