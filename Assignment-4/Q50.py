@@ -1,3 +1,4 @@
+# Q50: Write a program to create a simple user-defined package containing two modules and import functions from both modules.
 # Assignment 4 - Q50: Use a package containing addition and multiplication modules
 
 from student_package.addition import add
