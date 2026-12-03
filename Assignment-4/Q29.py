@@ -1,8 +1,8 @@
-# Assignment 4 - Q29: Demonstrate positional arguments
-
 def display_details(name, age, city):
-    print("Name:", name)
-    print("Age:", age)
-    print("City:", city)
+    print(f"Name: {name}")
+    print(f"Age: {age}")
+    print(f"City: {city}")
 
+
+# Values are passed in the same order as the function parameters.
 display_details("Amit", 20, "Dehradun")
