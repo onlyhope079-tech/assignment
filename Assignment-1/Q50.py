@@ -1,3 +1,4 @@
+# Q50: Write a program to store personal details in separate variables and display them in a formatted manner.
 # Assignment 1 - Q50: Display personal details in formatted form
 name = "U K Prajapati"
 roll_no = "ROLLNO"  # Edit this value
