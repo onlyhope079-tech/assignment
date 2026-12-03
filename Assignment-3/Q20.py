@@ -1,3 +1,4 @@
+# Q20: Write a program to demonstrate string formatting using the format() method and f-strings.
 # Assignment 3 - Q20: Demonstrate format() and f-strings
 
 name = input("Enter your name: ")
