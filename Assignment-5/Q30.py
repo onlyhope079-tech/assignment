@@ -1,0 +1,10 @@
+# Assignment 5 - Q30: Demonstrate close() and closed attribute
+
+file_name = "close_demo.txt"
+
+file = open(file_name, "w")
+file.write("Demonstrating close method.")
+print("Is file closed?", file.closed)
+
+file.close()
+print("Is file closed after close()?", file.closed)
