@@ -1,3 +1,4 @@
+# Q14: Write a program to calculate simple interest using principal, rate and time.
 # Assignment 1 - Q14: Calculate simple interest
 
 principal = 5000
