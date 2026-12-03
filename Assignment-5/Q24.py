@@ -1,3 +1,4 @@
+# Q24: Write a program to demonstrate opening a file in read and write mode (r+).
 # Assignment 5 - Q24: Demonstrate r+ mode
 
 file_name = "rplus_mode.txt"
