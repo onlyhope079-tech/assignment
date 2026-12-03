@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q37: Count digits in an integer
-
 number = abs(int(input("Enter an integer: ")))
 
 if number == 0:
