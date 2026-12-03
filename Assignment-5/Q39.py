@@ -1,3 +1,4 @@
+# Q39: Write a program to read a file and write its contents into another file in reverse character order.
 # Assignment 5 - Q39: Reverse file contents character by character into another file
 
 source_file = "reverse_source.txt"
