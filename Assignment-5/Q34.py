@@ -1,3 +1,4 @@
+# Q34: Write a program to count the occurrences of a particular word in a text file.
 # Assignment 5 - Q34: Count occurrences of a word in a file
 
 file_name = "word_count_sample.txt"
