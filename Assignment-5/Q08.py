@@ -1,3 +1,4 @@
+# Q8: Write a program to count the total number of words in a text file.
 # Assignment 5 - Q8: Count the number of words in a file
 
 file_name = "sample.txt"
