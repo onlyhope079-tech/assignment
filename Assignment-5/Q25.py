@@ -1,0 +1,10 @@
+# Assignment 5 - Q25: Demonstrate w+ mode
+
+file_name = "wplus_mode.txt"
+
+with open(file_name, "w+") as file:
+    file.write("This file is opened in w+ mode.")
+    file.seek(0)
+    print(file.read())
+
+print("File closed after the with block.")
