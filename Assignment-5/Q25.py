@@ -1,3 +1,4 @@
+# Q25: Write a program to demonstrate opening a file in write and read mode (w+).
 # Assignment 5 - Q25: Demonstrate w+ mode
 
 file_name = "wplus_mode.txt"
