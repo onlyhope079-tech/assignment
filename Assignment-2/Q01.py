@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q1: Arithmetic operations
-
 a = float(input("Enter first number: "))
 b = float(input("Enter second number: "))
 
