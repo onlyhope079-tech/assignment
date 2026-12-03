@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q20: Operator precedence
-
 a = int(input("Enter a: "))
 b = int(input("Enter b: "))
 c = int(input("Enter c: "))
