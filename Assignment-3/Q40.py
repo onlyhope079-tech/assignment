@@ -1,11 +1,7 @@
-# Assignment 3 - Q40: Find common elements in two lists
-
 first = [int(value) for value in input("Enter first list: ").split()]
 second = [int(value) for value in input("Enter second list: ").split()]
 
-common = []
-for item in first:
-    if item in second and item not in common:
-        common.append(item)
+# dict.fromkeys() removes duplicates without changing the original order.
+common = list(dict.fromkeys(item for item in first if item in second))
 
 print("Common elements:", common)
