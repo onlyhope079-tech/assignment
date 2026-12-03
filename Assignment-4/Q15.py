@@ -1,3 +1,4 @@
+# Q15: Write a function to check whether a number is even or odd.
 # Assignment 4 - Q15: Check whether a number is even or odd using a function
 
 def check_even_odd(number):
