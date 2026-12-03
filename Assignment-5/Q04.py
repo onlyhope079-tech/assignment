@@ -1,3 +1,4 @@
+# Q4: Write a program to read a file line by line using the readline() function.
 # Assignment 5 - Q4: Read a file line by line using readline()
 
 file_name = "sample.txt"
