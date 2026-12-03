@@ -1,3 +1,4 @@
+# Q30: Write a program to calculate electricity charges using different slabs with nested if statements.
 # Illustrative slabs (not an official tariff):
 # First 100 units: Rs. 1.50 per unit
 # Next 100 units: Rs. 2.50 per unit
