@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q23: Greatest among two numbers
-
 a = float(input("Enter first number: "))
 b = float(input("Enter second number: "))
 
