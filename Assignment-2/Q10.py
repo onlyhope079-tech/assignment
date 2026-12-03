@@ -1,3 +1,4 @@
+# Q10: Write a program to calculate the sum of the digits of a two-digit number.
 number = abs(int(input("Enter a two-digit number: ")))
 
 if 10 <= number <= 99:
