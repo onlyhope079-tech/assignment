@@ -1,3 +1,4 @@
+# Q38: Write a program to read a text file and convert all lowercase letters into uppercase letters in another file.
 # Assignment 5 - Q38: Convert file contents to uppercase and save in another file
 
 source_file = "lowercase_source.txt"
