@@ -1,5 +1,4 @@
 # Assignment 1 - Q2: Display student details
-# Name: U K Prajapati
 
 name = "U K Prajapati"
 roll_no = "250041"  # Edit this value
