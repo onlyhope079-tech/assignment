@@ -1,3 +1,4 @@
+# Q45: Write a program to create a new directory using the os module.
 # Assignment 5 - Q45: Create a directory using os.mkdir()
 
 import os
