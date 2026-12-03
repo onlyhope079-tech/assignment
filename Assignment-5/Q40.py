@@ -1,3 +1,4 @@
+# Q40: Write a program to merge the contents of two text files into a third file.
 first_file = "first_part.txt"
 second_file = "second_part.txt"
 merged_file = "merged_output.txt"
