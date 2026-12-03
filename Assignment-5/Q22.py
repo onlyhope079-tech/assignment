@@ -1,3 +1,4 @@
+# Q22: Write a program to demonstrate opening a file in write mode (w).
 # Assignment 5 - Q22: Open a file in write mode
 
 file_name = "write_mode.txt"
