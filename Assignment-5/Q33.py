@@ -1,3 +1,4 @@
+# Q33: Write a program to count the number of digits and special characters in a text file.
 # Assignment 5 - Q33: Count digits and special characters in a file
 
 file_name = "characters_sample.txt"
