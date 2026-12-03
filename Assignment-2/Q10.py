@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q10: Sum of digits of a two-digit number
-
 number = abs(int(input("Enter a two-digit number: ")))
 
 if 10 <= number <= 99:
