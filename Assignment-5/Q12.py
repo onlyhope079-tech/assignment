@@ -1,3 +1,4 @@
+# Q12: Write a program to write five student names into a text file.
 # Assignment 5 - Q12: Write five student names into a file
 
 file_name = "students.txt"
