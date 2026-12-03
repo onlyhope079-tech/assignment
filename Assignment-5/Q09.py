@@ -1,3 +1,4 @@
+# Q9: Write a program to display only those lines of a file that contain a particular word.
 # Assignment 5 - Q9: Display lines containing a given word
 
 file_name = "sample.txt"
