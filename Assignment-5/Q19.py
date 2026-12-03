@@ -1,0 +1,10 @@
+# Assignment 5 - Q19: Write a multiplication table into a file
+
+number = int(input("Enter a number: "))
+file_name = "multiplication_table.txt"
+
+with open(file_name, "w") as file:
+    for i in range(1, 11):
+        file.write(f"{number} x {i} = {number * i}\n")
+
+print("Multiplication table saved in", file_name)
