@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q21: Positive, negative or zero
-
 number = float(input("Enter a number: "))
 
 if number > 0:
