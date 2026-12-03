@@ -1,3 +1,4 @@
+# Q2: Write a program to read the entire contents of a file using the read() function.
 # Assignment 5 - Q2: Read the complete contents of a file using read()
 
 file_name = "sample.txt"
