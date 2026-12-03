@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q4: Compound assignment operators
-
 number = 10
 print("Initial value:", number)
 
