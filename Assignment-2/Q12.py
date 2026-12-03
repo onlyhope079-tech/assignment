@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q12: Logical AND, OR and NOT
-
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
 
