@@ -1,19 +1,13 @@
-# Assignment 5 - Q31: Count vowels in a file
-
 file_name = "vowels_sample.txt"
 
 try:
-    with open(file_name, "x") as file:
-        file.write("Python programming is interesting.")
+    with open(file_name, "x") as sample_file:
+        sample_file.write("Python programming is interesting.")
 except FileExistsError:
     pass
 
-with open(file_name, "r") as file:
-    content = file.read().lower()
+with open(file_name, "r") as sample_file:
+    content = sample_file.read().lower()
 
-count = 0
-for character in content:
-    if character in "aeiou":
-        count += 1
-
-print("Number of vowels:", count)
+vowel_count = sum(character in "aeiou" for character in content)
+print("Number of vowels:", vowel_count)
