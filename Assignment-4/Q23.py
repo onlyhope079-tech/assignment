@@ -1,3 +1,4 @@
+# Q23: Write a function to calculate the average of a list of numbers. <PARSED TEXT FOR PAGE: 6 / 8>
 # Assignment 4 - Q23: Calculate average of list elements using a function
 
 def calculate_average(numbers):
