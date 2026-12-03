@@ -1,3 +1,4 @@
+# Q24: Write a function to count vowels in a given string.
 # Assignment 4 - Q24: Count vowels in a string using a function
 
 def count_vowels(text):
