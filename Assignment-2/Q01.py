@@ -1,10 +1,17 @@
-a = float(input("Enter first number: "))
-b = float(input("Enter second number: "))
+def calculate(first, second):
+    print("Addition:", first + second)
+    print("Subtraction:", first - second)
+    print("Multiplication:", first * second)
 
-print("Addition:", a + b)
-print("Subtraction:", a - b)
-print("Multiplication:", a * b)
-if b != 0:
-    print("Division:", a / b)
-else:
-    print("Division is not possible because the second number is zero.")
+    if second == 0:
+        print("Division is not possible because the second number is zero.")
+    else:
+        print("Division:", round(first / second, 2))
+
+
+try:
+    a = float(input("Enter first number: "))
+    b = float(input("Enter second number: "))
+    calculate(a, b)
+except ValueError:
+    print("Please enter valid numbers.")
