@@ -1,3 +1,4 @@
+# Q3: Write a program to count vowels and consonants separately in a string. <PARSED TEXT FOR PAGE: 4 / 8>
 # Assignment 3 - Q3: Count vowels and consonants separately
 
 text = input("Enter a string: ")
