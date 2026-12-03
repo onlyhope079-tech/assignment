@@ -1,3 +1,4 @@
+# Q27: Write a program to assign grades based on student marks using if-elif-else.
 marks = float(input("Enter marks (0 to 100): "))
 
 if marks < 0 or marks > 100:
