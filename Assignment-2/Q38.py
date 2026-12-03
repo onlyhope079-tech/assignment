@@ -1,3 +1,4 @@
+# Q38: Write a program to calculate the sum of digits of a given number.
 number = abs(int(input("Enter an integer: ")))
 total = 0
 
