@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q19: Identity operators
-
 a = [1, 2, 3]
 b = a
 c = [1, 2, 3]
