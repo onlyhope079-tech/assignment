@@ -1,3 +1,4 @@
+# Q41: Write a program to demonstrate list slicing with different index ranges.
 # Assignment 3 - Q41: Demonstrate list slicing
 
 numbers = [10, 20, 30, 40, 50, 60, 70, 80]
