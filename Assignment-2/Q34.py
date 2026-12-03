@@ -1,3 +1,4 @@
+# Q34: Write a program to calculate the factorial of a given number using a loop.
 number = int(input("Enter a non-negative integer: "))
 
 if number < 0:
