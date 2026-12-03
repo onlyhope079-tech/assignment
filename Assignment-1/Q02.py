@@ -2,9 +2,9 @@
 # Name: U K Prajapati
 
 name = "U K Prajapati"
-roll_no = "ROLLNO"  # Edit this value
+roll_no = "250041"  # Edit this value
 branch = "BTech CSE"
-university = "UNIVERSITY NAME"  # Edit this value
+university = "VEER MADHO SINGH BHANDARI UTTARAKHAND TECHNICAL UNIVERSITY"  # Edit this value
 
 print("Name:", name)
 print("Roll Number:", roll_no)
