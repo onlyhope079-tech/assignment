@@ -1,3 +1,4 @@
+# Q7: Write a program to count the total number of lines in a text file.
 # Assignment 5 - Q7: Count the number of lines in a file
 
 file_name = "sample.txt"
