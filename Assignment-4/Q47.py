@@ -1,3 +1,4 @@
+# Q47: Write a program to use the random module to generate five random integers.
 # Assignment 4 - Q47: Generate five random integers
 
 import random
