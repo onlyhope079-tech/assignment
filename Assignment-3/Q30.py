@@ -1,3 +1,4 @@
+# Q30: Write a program to count the number of even and odd elements in a list.
 # Assignment 3 - Q30: Count even and odd numbers in a list
 
 numbers = [int(value) for value in input("Enter numbers separated by spaces: ").split()]
