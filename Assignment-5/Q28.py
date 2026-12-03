@@ -1,3 +1,4 @@
+# Q28: Write a program to change the file pointer position using seek().
 # Assignment 5 - Q28: Demonstrate seek() method
 
 file_name = "seek_demo.txt"
