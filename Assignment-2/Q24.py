@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q24: Greatest among three numbers
-
 a = float(input("Enter first number: "))
 b = float(input("Enter second number: "))
 c = float(input("Enter third number: "))
