@@ -1,9 +1,14 @@
-# Assignment 3 - Q26: Create a list of ten numbers
-
 numbers = []
 
-for i in range(10):
-    number = int(input(f"Enter number {i + 1}: "))
-    numbers.append(number)
+for index in range(10):
+    while True:
+        try:
+            value = int(input(f"Enter number {index + 1}: "))
+            numbers.append(value)
+            break
+        except ValueError:
+            print("Please enter a whole number.")
 
 print("List:", numbers)
+print("Total:", sum(numbers))
+print("Average:", sum(numbers) / len(numbers))
