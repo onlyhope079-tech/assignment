@@ -1,3 +1,4 @@
+# Q30: Write a program to demonstrate the use of close() and check whether a file is closed.
 # Assignment 5 - Q30: Demonstrate close() and closed attribute
 
 file_name = "close_demo.txt"
