@@ -1,3 +1,4 @@
+# Q21: Write a program to check whether a number is positive, negative or zero.
 number = float(input("Enter a number: "))
 
 if number > 0:
