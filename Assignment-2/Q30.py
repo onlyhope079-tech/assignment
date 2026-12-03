@@ -1,5 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q30: Electricity charges using nested if statements
 # Illustrative slabs (not an official tariff):
 # First 100 units: Rs. 1.50 per unit
 # Next 100 units: Rs. 2.50 per unit
