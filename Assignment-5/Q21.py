@@ -1,3 +1,4 @@
+# Q21: Write a program to demonstrate opening a file in read mode (r).
 # Assignment 5 - Q21: Open a file in read mode
 
 file_name = "read_mode.txt"
