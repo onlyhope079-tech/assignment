@@ -1,3 +1,4 @@
+# Q27: Write a program to access the first, last and middle elements of a list.
 # Assignment 3 - Q27: Display first, last and middle elements of a list
 
 numbers = [10, 20, 30, 40, 50, 60, 70]
