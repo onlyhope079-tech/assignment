@@ -1,3 +1,4 @@
+# Q38: Write a program to demonstrate the difference between local and global variables having the same name.
 # Assignment 4 - Q38: Local and global variables with the same name
 
 value = "Global value"
