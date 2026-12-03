@@ -1,3 +1,4 @@
+# Q20: Write a program to evaluate expressions and demonstrate Python operator precedence.
 a = int(input("Enter a: "))
 b = int(input("Enter b: "))
 c = int(input("Enter c: "))
