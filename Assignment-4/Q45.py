@@ -1,3 +1,4 @@
+# Q45: Write a program to demonstrate the use of the from module import * statement.
 # Assignment 4 - Q45: Import all functions from a module
 
 from arithmetic_module import *
