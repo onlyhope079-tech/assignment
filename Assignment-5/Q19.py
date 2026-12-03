@@ -1,3 +1,4 @@
+# Q19: Write a program to store the multiplication table of a given number in a text file.
 # Assignment 5 - Q19: Write a multiplication table into a file
 
 number = int(input("Enter a number: "))
