@@ -1,3 +1,4 @@
+# Q26: Write a program to create a list of 10 numbers and display all its elements.
 numbers = []
 
 for index in range(10):
