@@ -1,0 +1,9 @@
+# Name: U K Prajapati
+# Assignment 2 - Q12: Logical AND, OR and NOT
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print("Both numbers are positive (AND):", a > 0 and b > 0)
+print("At least one number is positive (OR):", a > 0 or b > 0)
+print("First number is not positive (NOT):", not (a > 0))
