@@ -1,5 +1,4 @@
 # Q18: Write a program to calculate the volume of a cube and a cuboid.
-# Assignment 1 - Q18: Calculate volume of a cube and cuboid
 
 side = 4
 length = 5
