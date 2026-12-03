@@ -1,6 +1,3 @@
-# Name: U K Prajapati
-# Assignment 2 - Q40: Prime numbers within a range
-
 start = int(input("Enter starting number: "))
 end = int(input("Enter ending number: "))
 
