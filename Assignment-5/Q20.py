@@ -1,3 +1,4 @@
+# Q20: Write a program to store the first 100 natural numbers in a text file.
 # Assignment 5 - Q20: Write the first 100 natural numbers into a file
 
 file_name = "natural_numbers.txt"
