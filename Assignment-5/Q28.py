@@ -1,0 +1,11 @@
+# Assignment 5 - Q28: Demonstrate seek() method
+
+file_name = "seek_demo.txt"
+
+with open(file_name, "w") as file:
+    file.write("Python Programming")
+
+with open(file_name, "r") as file:
+    print("First five characters:", file.read(5))
+    file.seek(0)
+    print("After moving to beginning:", file.read())
