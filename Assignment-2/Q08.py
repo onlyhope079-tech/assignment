@@ -1,0 +1,11 @@
+# Name: U K Prajapati
+# Assignment 2 - Q8: Swap two numbers using arithmetic operators
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print("Before swapping: a =", a, "b =", b)
+a = a + b
+b = a - b
+a = a - b
+print("After swapping: a =", a, "b =", b)
